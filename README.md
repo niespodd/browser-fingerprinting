@@ -416,6 +416,7 @@ These websites may be useful to test fingerprinting techniques against a web scr
 <tr><td><a href="https://fingerprint.com/products/bot-detection/">https://fingerprint.com/products/bot-detection/</a></td><td>-</td></tr>
 <tr><td><a href="https://abrahamjuliot.github.io/creepjs/">https://abrahamjuliot.github.io/creepjs/</a></td><td>Really creepy, the strongest of all</td></tr>
 <tr><td><a href="https://fingerprint-scan.com/browser_extensions">https://fingerprint-scan.com/browser_extensions</a></td><td>Probes installed browser extensions against a database of known web-accessible extension resources</td></tr>
+<tr><td><a href="https://packet.guru/whoami">https://packet.guru/whoami</a></td><td>Shows whether the TCP/IP, TLS (JA4) and HTTP/2 fingerprints fit the User-Agent you send, plus WebRTC, DNS, canvas, audio and webdriver checks</td></tr>
 </tbody>
 </table>
 
