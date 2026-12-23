@@ -416,6 +416,7 @@ These websites may be useful to test fingerprinting techniques against a web scr
 <tr><td><a href="https://fingerprint.com/products/bot-detection/">https://fingerprint.com/products/bot-detection/</a></td><td>-</td></tr>
 <tr><td><a href="https://abrahamjuliot.github.io/creepjs/">https://abrahamjuliot.github.io/creepjs/</a></td><td>Really creepy, the strongest of all</td></tr>
 <tr><td><a href="https://fingerprint-scan.com/browser_extensions">https://fingerprint-scan.com/browser_extensions</a></td><td>Probes installed browser extensions against a database of known web-accessible extension resources</td></tr>
+<tr><td><a href="https://headless-check.pages.dev/">https://headless-check.pages.dev/</a></td><td>29 checks (webdriver and automation variables, client hints vs headers, WebGL, WebRTC, fonts, IP network, TLS), each marked pass, warn or leak, plus an overall verdict; the JSON report can be read from Playwright, Puppeteer or Selenium</td></tr>
 </tbody>
 </table>
 
