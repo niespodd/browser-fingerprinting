@@ -403,6 +403,7 @@ These websites may be useful to test fingerprinting techniques against a web scr
 <tr><td><a href="https://coveryourtracks.eff.org/">https://coveryourtracks.eff.org/</a></td><td>-</td></tr>
 <tr><td><a href="https://www.deviceinfo.me/">https://www.deviceinfo.me/</a></td><td>-</td></tr>
 <tr><td><a href="https://amiunique.org/">https://amiunique.org/</a></td><td>-</td></tr>
+<tr><td><a href="https://alexi.sh/tools/browser-fingerprint-test">https://alexi.sh/tools/browser-fingerprint-test</a></td><td>Client-side test of 19 signals (canvas hash, WebGL vendor/renderer, audio hash, fonts, timezone...) with a uniqueness estimate, nothing uploaded</td></tr>
 <tr><td><a href="http://uniquemachine.org/">http://uniquemachine.org/</a></td><td>-</td></tr>
 <tr><td><a href="http://dnscookie.com/">http://dnscookie.com/</a></td><td>-</td></tr>
 <tr><td><a href="https://whatleaks.com/">https://whatleaks.com/</a></td><td>-</td></tr>
